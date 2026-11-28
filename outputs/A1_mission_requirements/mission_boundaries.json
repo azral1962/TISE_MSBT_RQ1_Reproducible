@@ -1,0 +1,11 @@
+{
+  "initial_state": "Synthetic raw stocks and local policies; no empirical claim",
+  "scope_exclusions": [
+    "nutrition validation",
+    "consumer field experiments",
+    "economic profitability",
+    "legal opinion"
+  ],
+  "system_boundary": "Two suppliers, two vendors, six passport types, consumers, rights, waste",
+  "target": "Coherent mission representation + safe executable reference slice"
+}

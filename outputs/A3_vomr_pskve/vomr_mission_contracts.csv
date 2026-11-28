@@ -1,0 +1,13 @@
+agent,mission,resources,outputs,value,value_validation
+SUP1,Supply ingredients A,role_specific,role_specific,context_dependent,PENDING_EMPIRICAL
+SUP2,Supply ingredients B,role_specific,role_specific,context_dependent,PENDING_EMPIRICAL
+VEN1,Prepare and serve meals,role_specific,role_specific,context_dependent,PENDING_EMPIRICAL
+VEN2,Prepare and serve meals,role_specific,role_specific,context_dependent,PENDING_EMPIRICAL
+FD,Specify menu designs and knowledge,role_specific,role_specific,context_dependent,PENDING_EMPIRICAL
+FO,Manage authorized recipe access,role_specific,role_specific,context_dependent,PENDING_EMPIRICAL
+CON,Obtain affordable acceptable meals,role_specific,role_specific,context_dependent,PENDING_EMPIRICAL
+OP,Coordinate information and settlement,role_specific,role_specific,context_dependent,PENDING_EMPIRICAL
+GOV,Define the service and safety constraints,role_specific,role_specific,context_dependent,PENDING_EMPIRICAL
+ENV,Collect and account for residues and waste,role_specific,role_specific,context_dependent,PENDING_EMPIRICAL
+FIN,Provide working capital and track obligations,role_specific,role_specific,context_dependent,PENDING_EMPIRICAL
+KNOW,Provide validated information,role_specific,role_specific,context_dependent,PENDING_EMPIRICAL

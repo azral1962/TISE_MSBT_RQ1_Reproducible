@@ -1,0 +1,19 @@
+id,layer,requirement,responsible,trace_L5,trace_L4,trace_L3,trace_L2,trace_L1,evidence,critical
+R01,L5,Mission and measurable initial/target states,GOV,MISSION_MSBT,ROUTE_GOV,ARCH_GOV,RULE_ecosystem_mission,RES_GOV,ecosystem_mission,True
+R02,L5,Individual stakeholder mission identities,CON,MISSION_MSBT,ROUTE_CON,ARCH_CON,RULE_stakeholder_mission,RES_CON,stakeholder_mission,True
+R03,L5,Ecosystem health/affordability constraints as predicates,GOV,MISSION_MSBT,ROUTE_GOV,ARCH_GOV,RULE_governance_rules,RES_GOV,governance_rules,True
+R04,L4,Alternative production routes,VEN1,MISSION_MSBT,ROUTE_VEN1,ARCH_VEN1,RULE_routes,RES_VEN1,routes,True
+R05,L4,Supply demand synchronization,OP,MISSION_MSBT,ROUTE_OP,ARCH_OP,RULE_temporal_mismatch,RES_OP,temporal_mismatch,True
+R06,L3,Food Passport P/S/K/V/E typing,FD,MISSION_MSBT,ROUTE_FD,ARCH_FD,RULE_passport_registry,RES_FD,passport_registry,True
+R07,L3,Food Passport type vs batch vs served instance,FD,MISSION_MSBT,ROUTE_FD,ARCH_FD,RULE_passport_identity,RES_FD,passport_identity,True
+R08,L3,Agent roles and instrument ownership,VEN2,MISSION_MSBT,ROUTE_VEN2,ARCH_VEN2,RULE_agent_registry,RES_VEN2,agent_registry,True
+R09,L3,Contract and recipe authorization,FO,MISSION_MSBT,ROUTE_FO,ARCH_FO,RULE_contract_registry,RES_FO,contract_registry,True
+R10,L2,Material transformation with stated yields,VEN1,MISSION_MSBT,ROUTE_VEN1,ARCH_VEN1,RULE_production_model,RES_VEN1,production_model,True
+R11,L2,VOMR resource-output-value ledger,OP,MISSION_MSBT,ROUTE_OP,ARCH_OP,RULE_vomr_events,RES_OP,vomr_events,True
+R12,L2,PSKVE typed exchange endpoints,OP,MISSION_MSBT,ROUTE_OP,ARCH_OP,RULE_exchange_ports,RES_OP,exchange_ports,True
+R13,L2,Non-rival knowledge read/access semantics,KNOW,MISSION_MSBT,ROUTE_KNOW,ARCH_KNOW,RULE_knowledge_rules,RES_KNOW,knowledge_rules,True
+R14,L2,Planned/committed/realized MIG separation,VEN1,MISSION_MSBT,ROUTE_VEN1,ARCH_VEN1,RULE_mig_profiles,RES_VEN1,mig_profiles,True
+R15,L2,"No production without inputs, capacity or authority",GOV,MISSION_MSBT,ROUTE_GOV,ARCH_GOV,RULE_execution_guards,RES_GOV,execution_guards,True
+R16,L1,Physical mass balance including work in progress,ENV,MISSION_MSBT,ROUTE_ENV,ARCH_ENV,RULE_material_balance,RES_ENV,material_balance,True
+R17,L1,Financial postings balanced by counterparty,FIN,MISSION_MSBT,ROUTE_FIN,ARCH_FIN,RULE_financial_ledger,RES_FIN,financial_ledger,True
+R18,L1,Reproducibility and source provenance,OP,MISSION_MSBT,ROUTE_OP,ARCH_OP,RULE_run_manifest,RES_OP,run_manifest,True

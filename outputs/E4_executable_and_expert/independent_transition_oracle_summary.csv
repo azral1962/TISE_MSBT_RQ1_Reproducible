@@ -1,0 +1,2 @@
+number_of_states,binary_controls,cases,passed,failed,status
+10,5,320,320,0,SYNTHETIC_FINITE_STATE_CHECK_ONLY

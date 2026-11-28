@@ -1,0 +1,314 @@
+[
+  {
+    "designer": "FD",
+    "environment": {
+      "energy_impact": "NOT_MEASURED",
+      "mass_unit": "kg",
+      "residue_route": "ENV",
+      "water_impact": "NOT_MEASURED"
+    },
+    "id": "FP01",
+    "identity_levels": [
+      "type",
+      "batch",
+      "served_instance"
+    ],
+    "knowledge": {
+      "access_right": "license-required",
+      "provenance": "synthetic example",
+      "recipe_id": "RECIPE_FP01"
+    },
+    "name": "Budget Nutritious Meal",
+    "product": {
+      "input_kg": 150.0,
+      "input_kind": "synthetic ingredient-equivalent",
+      "meal_yield": 0.8,
+      "residue_yield": 0.2
+    },
+    "raw_kg": 150.0,
+    "rights_manager": "FO",
+    "service": {
+      "service_target": "campus availability",
+      "stages": [
+        "receive",
+        "prepare",
+        "cook",
+        "pack",
+        "serve"
+      ]
+    },
+    "supplier": "SUP1",
+    "target_meals_kg": 120.0,
+    "values": {
+      "health_evidence": "NOT_MEASURED",
+      "money_unit": "IDR",
+      "normative_predicates": [
+        "food_safety_review_required",
+        "affordability_review_required"
+      ],
+      "taste_evidence": "NOT_MEASURED"
+    },
+    "vendor": "VEN1",
+    "version": "1.0-synthetic"
+  },
+  {
+    "designer": "FD",
+    "environment": {
+      "energy_impact": "NOT_MEASURED",
+      "mass_unit": "kg",
+      "residue_route": "ENV",
+      "water_impact": "NOT_MEASURED"
+    },
+    "id": "FP02",
+    "identity_levels": [
+      "type",
+      "batch",
+      "served_instance"
+    ],
+    "knowledge": {
+      "access_right": "license-required",
+      "provenance": "synthetic example",
+      "recipe_id": "RECIPE_FP02"
+    },
+    "name": "Balanced Chicken Meal",
+    "product": {
+      "input_kg": 100.0,
+      "input_kind": "synthetic ingredient-equivalent",
+      "meal_yield": 0.8,
+      "residue_yield": 0.2
+    },
+    "raw_kg": 100.0,
+    "rights_manager": "FO",
+    "service": {
+      "service_target": "campus availability",
+      "stages": [
+        "receive",
+        "prepare",
+        "cook",
+        "pack",
+        "serve"
+      ]
+    },
+    "supplier": "SUP1",
+    "target_meals_kg": 80.0,
+    "values": {
+      "health_evidence": "NOT_MEASURED",
+      "money_unit": "IDR",
+      "normative_predicates": [
+        "food_safety_review_required",
+        "affordability_review_required"
+      ],
+      "taste_evidence": "NOT_MEASURED"
+    },
+    "vendor": "VEN1",
+    "version": "1.0-synthetic"
+  },
+  {
+    "designer": "FD",
+    "environment": {
+      "energy_impact": "NOT_MEASURED",
+      "mass_unit": "kg",
+      "residue_route": "ENV",
+      "water_impact": "NOT_MEASURED"
+    },
+    "id": "FP03",
+    "identity_levels": [
+      "type",
+      "batch",
+      "served_instance"
+    ],
+    "knowledge": {
+      "access_right": "license-required",
+      "provenance": "synthetic example",
+      "recipe_id": "RECIPE_FP03"
+    },
+    "name": "Local Fish Meal",
+    "product": {
+      "input_kg": 75.0,
+      "input_kind": "synthetic ingredient-equivalent",
+      "meal_yield": 0.8,
+      "residue_yield": 0.2
+    },
+    "raw_kg": 75.0,
+    "rights_manager": "FO",
+    "service": {
+      "service_target": "campus availability",
+      "stages": [
+        "receive",
+        "prepare",
+        "cook",
+        "pack",
+        "serve"
+      ]
+    },
+    "supplier": "SUP2",
+    "target_meals_kg": 60.0,
+    "values": {
+      "health_evidence": "NOT_MEASURED",
+      "money_unit": "IDR",
+      "normative_predicates": [
+        "food_safety_review_required",
+        "affordability_review_required"
+      ],
+      "taste_evidence": "NOT_MEASURED"
+    },
+    "vendor": "VEN1",
+    "version": "1.0-synthetic"
+  },
+  {
+    "designer": "FD",
+    "environment": {
+      "energy_impact": "NOT_MEASURED",
+      "mass_unit": "kg",
+      "residue_route": "ENV",
+      "water_impact": "NOT_MEASURED"
+    },
+    "id": "FP04",
+    "identity_levels": [
+      "type",
+      "batch",
+      "served_instance"
+    ],
+    "knowledge": {
+      "access_right": "license-required",
+      "provenance": "synthetic example",
+      "recipe_id": "RECIPE_FP04"
+    },
+    "name": "Gado-Gado Campus Meal",
+    "product": {
+      "input_kg": 75.0,
+      "input_kind": "synthetic ingredient-equivalent",
+      "meal_yield": 0.8,
+      "residue_yield": 0.2
+    },
+    "raw_kg": 75.0,
+    "rights_manager": "FO",
+    "service": {
+      "service_target": "campus availability",
+      "stages": [
+        "receive",
+        "prepare",
+        "cook",
+        "pack",
+        "serve"
+      ]
+    },
+    "supplier": "SUP2",
+    "target_meals_kg": 60.0,
+    "values": {
+      "health_evidence": "NOT_MEASURED",
+      "money_unit": "IDR",
+      "normative_predicates": [
+        "food_safety_review_required",
+        "affordability_review_required"
+      ],
+      "taste_evidence": "NOT_MEASURED"
+    },
+    "vendor": "VEN2",
+    "version": "1.0-synthetic"
+  },
+  {
+    "designer": "FD",
+    "environment": {
+      "energy_impact": "NOT_MEASURED",
+      "mass_unit": "kg",
+      "residue_route": "ENV",
+      "water_impact": "NOT_MEASURED"
+    },
+    "id": "FP05",
+    "identity_levels": [
+      "type",
+      "batch",
+      "served_instance"
+    ],
+    "knowledge": {
+      "access_right": "license-required",
+      "provenance": "synthetic example",
+      "recipe_id": "RECIPE_FP05"
+    },
+    "name": "Plant-Based Meal",
+    "product": {
+      "input_kg": 50.0,
+      "input_kind": "synthetic ingredient-equivalent",
+      "meal_yield": 0.8,
+      "residue_yield": 0.2
+    },
+    "raw_kg": 50.0,
+    "rights_manager": "FO",
+    "service": {
+      "service_target": "campus availability",
+      "stages": [
+        "receive",
+        "prepare",
+        "cook",
+        "pack",
+        "serve"
+      ]
+    },
+    "supplier": "SUP1",
+    "target_meals_kg": 40.0,
+    "values": {
+      "health_evidence": "NOT_MEASURED",
+      "money_unit": "IDR",
+      "normative_predicates": [
+        "food_safety_review_required",
+        "affordability_review_required"
+      ],
+      "taste_evidence": "NOT_MEASURED"
+    },
+    "vendor": "VEN2",
+    "version": "1.0-synthetic"
+  },
+  {
+    "designer": "FD",
+    "environment": {
+      "energy_impact": "NOT_MEASURED",
+      "mass_unit": "kg",
+      "residue_route": "ENV",
+      "water_impact": "NOT_MEASURED"
+    },
+    "id": "FP06",
+    "identity_levels": [
+      "type",
+      "batch",
+      "served_instance"
+    ],
+    "knowledge": {
+      "access_right": "license-required",
+      "provenance": "synthetic example",
+      "recipe_id": "RECIPE_FP06"
+    },
+    "name": "Quick Breakfast Meal",
+    "product": {
+      "input_kg": 50.0,
+      "input_kind": "synthetic ingredient-equivalent",
+      "meal_yield": 0.8,
+      "residue_yield": 0.2
+    },
+    "raw_kg": 50.0,
+    "rights_manager": "FO",
+    "service": {
+      "service_target": "campus availability",
+      "stages": [
+        "receive",
+        "prepare",
+        "cook",
+        "pack",
+        "serve"
+      ]
+    },
+    "supplier": "SUP2",
+    "target_meals_kg": 40.0,
+    "values": {
+      "health_evidence": "NOT_MEASURED",
+      "money_unit": "IDR",
+      "normative_predicates": [
+        "food_safety_review_required",
+        "affordability_review_required"
+      ],
+      "taste_evidence": "NOT_MEASURED"
+    },
+    "vendor": "VEN2",
+    "version": "1.0-synthetic"
+  }
+]

@@ -1,0 +1,6 @@
+claim,status,evidence
+H1a: structural model coherence,PARTIALLY_SUPPORTED,E1; E2 nested coverage; expert review pending
+H1b: MIG improves temporal expressiveness,NOT_PROVEN_COMPARATIVELY,E3 illustrates time and mismatch; independent feature-matched baseline required
+H1c: bounded executable semantics,SUPPORTED_IN_TESTED_SYNTHETIC_SCOPE,E3 balances and E4 finite-state checks
+Campus food is nutritious/tasty/affordable,NO_EMPIRICAL_EVIDENCE,"No nutritional lab data, taste survey or observed price study"
+Model has passed independent expert review,NOT_EVALUATED,Review forms provided but left blank

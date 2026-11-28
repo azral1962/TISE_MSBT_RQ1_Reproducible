@@ -1,0 +1,5 @@
+model,queries_within_synthetic_scope,queries_supported_by_specification,structural_support_rate,interpretation
+B0,11,2,0.18181818181818182,Nested specification coverage only; not proof of superior expressiveness
+B1,11,5,0.45454545454545453,Nested specification coverage only; not proof of superior expressiveness
+B2,11,8,0.7272727272727273,Nested specification coverage only; not proof of superior expressiveness
+B3,11,11,1.0,Nested specification coverage only; not proof of superior expressiveness

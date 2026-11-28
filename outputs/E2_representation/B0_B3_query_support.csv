@@ -1,0 +1,49 @@
+model,question_id,question,required_feature,status
+B0,CQ01,Identify supplier and ingredient quantities for FP02,product,SUPPORTED_BY_SPECIFICATION
+B0,CQ02,Find the vendor assigned to FP04,product,SUPPORTED_BY_SPECIFICATION
+B0,CQ03,"Trace designer, owner and recipe authorization",passport,NOT_REPRESENTED
+B0,CQ04,Retrieve stated knowledge and conformance checks,passport,NOT_REPRESENTED
+B0,CQ05,Trace environment and waste classification,passport,NOT_REPRESENTED
+B0,CQ06,"Trace input, mission, output and realized value separately",vomr,NOT_REPRESENTED
+B0,CQ07,Trace cash transfer and its counterpart,vomr,NOT_REPRESENTED
+B0,CQ08,Trace authorized knowledge transfer without consuming source,vomr,NOT_REPRESENTED
+B0,CQ09,Distinguish committed from actual MIG,mig,NOT_REPRESENTED
+B0,CQ10,Explain temporal supply and production mismatch,mig,NOT_REPRESENTED
+B0,CQ11,Trace lead time from supplier to consumer outcome,mig,NOT_REPRESENTED
+B0,CQ12,Prove a meal is genuinely nutritious by laboratory assay,empirical,OUT_OF_SCOPE_EMPIRICAL
+B1,CQ01,Identify supplier and ingredient quantities for FP02,product,SUPPORTED_BY_SPECIFICATION
+B1,CQ02,Find the vendor assigned to FP04,product,SUPPORTED_BY_SPECIFICATION
+B1,CQ03,"Trace designer, owner and recipe authorization",passport,SUPPORTED_BY_SPECIFICATION
+B1,CQ04,Retrieve stated knowledge and conformance checks,passport,SUPPORTED_BY_SPECIFICATION
+B1,CQ05,Trace environment and waste classification,passport,SUPPORTED_BY_SPECIFICATION
+B1,CQ06,"Trace input, mission, output and realized value separately",vomr,NOT_REPRESENTED
+B1,CQ07,Trace cash transfer and its counterpart,vomr,NOT_REPRESENTED
+B1,CQ08,Trace authorized knowledge transfer without consuming source,vomr,NOT_REPRESENTED
+B1,CQ09,Distinguish committed from actual MIG,mig,NOT_REPRESENTED
+B1,CQ10,Explain temporal supply and production mismatch,mig,NOT_REPRESENTED
+B1,CQ11,Trace lead time from supplier to consumer outcome,mig,NOT_REPRESENTED
+B1,CQ12,Prove a meal is genuinely nutritious by laboratory assay,empirical,OUT_OF_SCOPE_EMPIRICAL
+B2,CQ01,Identify supplier and ingredient quantities for FP02,product,SUPPORTED_BY_SPECIFICATION
+B2,CQ02,Find the vendor assigned to FP04,product,SUPPORTED_BY_SPECIFICATION
+B2,CQ03,"Trace designer, owner and recipe authorization",passport,SUPPORTED_BY_SPECIFICATION
+B2,CQ04,Retrieve stated knowledge and conformance checks,passport,SUPPORTED_BY_SPECIFICATION
+B2,CQ05,Trace environment and waste classification,passport,SUPPORTED_BY_SPECIFICATION
+B2,CQ06,"Trace input, mission, output and realized value separately",vomr,SUPPORTED_BY_SPECIFICATION
+B2,CQ07,Trace cash transfer and its counterpart,vomr,SUPPORTED_BY_SPECIFICATION
+B2,CQ08,Trace authorized knowledge transfer without consuming source,vomr,SUPPORTED_BY_SPECIFICATION
+B2,CQ09,Distinguish committed from actual MIG,mig,NOT_REPRESENTED
+B2,CQ10,Explain temporal supply and production mismatch,mig,NOT_REPRESENTED
+B2,CQ11,Trace lead time from supplier to consumer outcome,mig,NOT_REPRESENTED
+B2,CQ12,Prove a meal is genuinely nutritious by laboratory assay,empirical,OUT_OF_SCOPE_EMPIRICAL
+B3,CQ01,Identify supplier and ingredient quantities for FP02,product,SUPPORTED_BY_SPECIFICATION
+B3,CQ02,Find the vendor assigned to FP04,product,SUPPORTED_BY_SPECIFICATION
+B3,CQ03,"Trace designer, owner and recipe authorization",passport,SUPPORTED_BY_SPECIFICATION
+B3,CQ04,Retrieve stated knowledge and conformance checks,passport,SUPPORTED_BY_SPECIFICATION
+B3,CQ05,Trace environment and waste classification,passport,SUPPORTED_BY_SPECIFICATION
+B3,CQ06,"Trace input, mission, output and realized value separately",vomr,SUPPORTED_BY_SPECIFICATION
+B3,CQ07,Trace cash transfer and its counterpart,vomr,SUPPORTED_BY_SPECIFICATION
+B3,CQ08,Trace authorized knowledge transfer without consuming source,vomr,SUPPORTED_BY_SPECIFICATION
+B3,CQ09,Distinguish committed from actual MIG,mig,SUPPORTED_BY_SPECIFICATION
+B3,CQ10,Explain temporal supply and production mismatch,mig,SUPPORTED_BY_SPECIFICATION
+B3,CQ11,Trace lead time from supplier to consumer outcome,mig,SUPPORTED_BY_SPECIFICATION
+B3,CQ12,Prove a meal is genuinely nutritious by laboratory assay,empirical,OUT_OF_SCOPE_EMPIRICAL

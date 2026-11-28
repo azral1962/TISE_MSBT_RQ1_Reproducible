@@ -1,0 +1,18 @@
+test_b0_b3_monotonic_feature_scope (test_rq1.TestRQ1.test_b0_b3_monotonic_feature_scope) ... ok
+test_bad_configuration_probes (test_rq1.TestRQ1.test_bad_configuration_probes) ... ok
+test_competency_no_fake_nutrition (test_rq1.TestRQ1.test_competency_no_fake_nutrition) ... ok
+test_delayed_supply_does_not_serve_earlier (test_rq1.TestRQ1.test_delayed_supply_does_not_serve_earlier) ... ok
+test_finite_state_oracle (test_rq1.TestRQ1.test_finite_state_oracle) ... ok
+test_five_layers (test_rq1.TestRQ1.test_five_layers) ... ok
+test_knowledge_prevents_fp05 (test_rq1.TestRQ1.test_knowledge_prevents_fp05) ... ok
+test_license_prevents_consumption_of_fp02 (test_rq1.TestRQ1.test_license_prevents_consumption_of_fp02) ... ok
+test_mass_and_cash_all_scenarios (test_rq1.TestRQ1.test_mass_and_cash_all_scenarios) ... ok
+test_model_valid (test_rq1.TestRQ1.test_model_valid) ... ok
+test_passport_count (test_rq1.TestRQ1.test_passport_count) ... ok
+test_repeatability (test_rq1.TestRQ1.test_repeatability) ... ok
+test_traceability (test_rq1.TestRQ1.test_traceability) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.045s
+
+OK

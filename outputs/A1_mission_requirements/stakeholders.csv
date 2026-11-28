@@ -1,0 +1,13 @@
+id,role,mission,layer
+SUP1,supplier,Supply ingredients A,L5
+SUP2,supplier,Supply ingredients B,L5
+VEN1,vendor,Prepare and serve meals,L5
+VEN2,vendor,Prepare and serve meals,L5
+FD,food_designer,Specify menu designs and knowledge,L5
+FO,food_owner,Manage authorized recipe access,L5
+CON,consumer,Obtain affordable acceptable meals,L5
+OP,operator,Coordinate information and settlement,L5
+GOV,campus,Define the service and safety constraints,L5
+ENV,waste_manager,Collect and account for residues and waste,L5
+FIN,financier,Provide working capital and track obligations,L5
+KNOW,knowledge_provider,Provide validated information,L5

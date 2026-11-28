@@ -1,0 +1,1304 @@
+{
+  "capacity": {
+    "SUP1": 100.0,
+    "SUP2": 100.0,
+    "VEN1": {
+      "cook": 60.0,
+      "pack": 80.0,
+      "prepare": 60.0
+    },
+    "VEN2": {
+      "cook": 60.0,
+      "pack": 80.0,
+      "prepare": 60.0
+    }
+  },
+  "connections": [
+    {
+      "from": "SUP1",
+      "passport": "FP01",
+      "to": "VEN1",
+      "type": "material",
+      "unit": "kg"
+    },
+    {
+      "from": "FD",
+      "passport": "FP01",
+      "to": "VEN1",
+      "type": "knowledge",
+      "unit": "reference"
+    },
+    {
+      "from": "FO",
+      "passport": "FP01",
+      "to": "VEN1",
+      "type": "license",
+      "unit": "authorization"
+    },
+    {
+      "from": "VEN1",
+      "passport": "FP01",
+      "to": "CON",
+      "type": "service_product",
+      "unit": "kg"
+    },
+    {
+      "from": "VEN1",
+      "passport": "FP01",
+      "to": "ENV",
+      "type": "residue",
+      "unit": "kg"
+    },
+    {
+      "from": "CON",
+      "passport": "FP01",
+      "to": "VEN1",
+      "type": "payment",
+      "unit": "IDR"
+    },
+    {
+      "from": "SUP1",
+      "passport": "FP02",
+      "to": "VEN1",
+      "type": "material",
+      "unit": "kg"
+    },
+    {
+      "from": "FD",
+      "passport": "FP02",
+      "to": "VEN1",
+      "type": "knowledge",
+      "unit": "reference"
+    },
+    {
+      "from": "FO",
+      "passport": "FP02",
+      "to": "VEN1",
+      "type": "license",
+      "unit": "authorization"
+    },
+    {
+      "from": "VEN1",
+      "passport": "FP02",
+      "to": "CON",
+      "type": "service_product",
+      "unit": "kg"
+    },
+    {
+      "from": "VEN1",
+      "passport": "FP02",
+      "to": "ENV",
+      "type": "residue",
+      "unit": "kg"
+    },
+    {
+      "from": "CON",
+      "passport": "FP02",
+      "to": "VEN1",
+      "type": "payment",
+      "unit": "IDR"
+    },
+    {
+      "from": "SUP2",
+      "passport": "FP03",
+      "to": "VEN1",
+      "type": "material",
+      "unit": "kg"
+    },
+    {
+      "from": "FD",
+      "passport": "FP03",
+      "to": "VEN1",
+      "type": "knowledge",
+      "unit": "reference"
+    },
+    {
+      "from": "FO",
+      "passport": "FP03",
+      "to": "VEN1",
+      "type": "license",
+      "unit": "authorization"
+    },
+    {
+      "from": "VEN1",
+      "passport": "FP03",
+      "to": "CON",
+      "type": "service_product",
+      "unit": "kg"
+    },
+    {
+      "from": "VEN1",
+      "passport": "FP03",
+      "to": "ENV",
+      "type": "residue",
+      "unit": "kg"
+    },
+    {
+      "from": "CON",
+      "passport": "FP03",
+      "to": "VEN1",
+      "type": "payment",
+      "unit": "IDR"
+    },
+    {
+      "from": "SUP2",
+      "passport": "FP04",
+      "to": "VEN2",
+      "type": "material",
+      "unit": "kg"
+    },
+    {
+      "from": "FD",
+      "passport": "FP04",
+      "to": "VEN2",
+      "type": "knowledge",
+      "unit": "reference"
+    },
+    {
+      "from": "FO",
+      "passport": "FP04",
+      "to": "VEN2",
+      "type": "license",
+      "unit": "authorization"
+    },
+    {
+      "from": "VEN2",
+      "passport": "FP04",
+      "to": "CON",
+      "type": "service_product",
+      "unit": "kg"
+    },
+    {
+      "from": "VEN2",
+      "passport": "FP04",
+      "to": "ENV",
+      "type": "residue",
+      "unit": "kg"
+    },
+    {
+      "from": "CON",
+      "passport": "FP04",
+      "to": "VEN2",
+      "type": "payment",
+      "unit": "IDR"
+    },
+    {
+      "from": "SUP1",
+      "passport": "FP05",
+      "to": "VEN2",
+      "type": "material",
+      "unit": "kg"
+    },
+    {
+      "from": "FD",
+      "passport": "FP05",
+      "to": "VEN2",
+      "type": "knowledge",
+      "unit": "reference"
+    },
+    {
+      "from": "FO",
+      "passport": "FP05",
+      "to": "VEN2",
+      "type": "license",
+      "unit": "authorization"
+    },
+    {
+      "from": "VEN2",
+      "passport": "FP05",
+      "to": "CON",
+      "type": "service_product",
+      "unit": "kg"
+    },
+    {
+      "from": "VEN2",
+      "passport": "FP05",
+      "to": "ENV",
+      "type": "residue",
+      "unit": "kg"
+    },
+    {
+      "from": "CON",
+      "passport": "FP05",
+      "to": "VEN2",
+      "type": "payment",
+      "unit": "IDR"
+    },
+    {
+      "from": "SUP2",
+      "passport": "FP06",
+      "to": "VEN2",
+      "type": "material",
+      "unit": "kg"
+    },
+    {
+      "from": "FD",
+      "passport": "FP06",
+      "to": "VEN2",
+      "type": "knowledge",
+      "unit": "reference"
+    },
+    {
+      "from": "FO",
+      "passport": "FP06",
+      "to": "VEN2",
+      "type": "license",
+      "unit": "authorization"
+    },
+    {
+      "from": "VEN2",
+      "passport": "FP06",
+      "to": "CON",
+      "type": "service_product",
+      "unit": "kg"
+    },
+    {
+      "from": "VEN2",
+      "passport": "FP06",
+      "to": "ENV",
+      "type": "residue",
+      "unit": "kg"
+    },
+    {
+      "from": "CON",
+      "passport": "FP06",
+      "to": "VEN2",
+      "type": "payment",
+      "unit": "IDR"
+    }
+  ],
+  "data_status": "SYNTHETIC_NOT_FIELD_VALIDATED",
+  "known_recipe_ids": [
+    "RECIPE_FP01",
+    "RECIPE_FP02",
+    "RECIPE_FP03",
+    "RECIPE_FP04",
+    "RECIPE_FP05",
+    "RECIPE_FP06"
+  ],
+  "layers": {
+    "L1": "Resources and Technology: ingredients, labor, capital, data, computing",
+    "L2": "Engine: VOMR, PSKVE exchanges, workflow and MIG rules",
+    "L3": "Architecture: Food Passports, agents, facilities, contracts",
+    "L4": "Routes: feasible alternatives from initial to target states",
+    "L5": "Ecosystem: stakeholder needs, missions, values, viability"
+  },
+  "licenses": {
+    "FP01": [
+      "VEN1"
+    ],
+    "FP02": [
+      "VEN1"
+    ],
+    "FP03": [
+      "VEN1"
+    ],
+    "FP04": [
+      "VEN2"
+    ],
+    "FP05": [
+      "VEN2"
+    ],
+    "FP06": [
+      "VEN2"
+    ]
+  },
+  "model_boundaries": {
+    "finance": "cash transfers only, not accrual profitability",
+    "non_rival_knowledge": "copy/read without consuming origin",
+    "normative_values": "predicates, not monetary profit",
+    "nutrition": "unvalidated placeholder",
+    "rights": "synthetic authorization only"
+  },
+  "model_version": "1.0",
+  "name": "TISE-MSBT RQ1 synthetic reference model",
+  "operations": [
+    {
+      "duration_h": 1,
+      "id": "FP01_prepare",
+      "instrument": "VEN1_prepare",
+      "nominal_kg_per_h": 60.0,
+      "operator": "VEN1",
+      "passport": "FP01"
+    },
+    {
+      "duration_h": 1,
+      "id": "FP01_cook",
+      "instrument": "VEN1_cook",
+      "nominal_kg_per_h": 60.0,
+      "operator": "VEN1",
+      "passport": "FP01"
+    },
+    {
+      "duration_h": 1,
+      "id": "FP01_pack",
+      "instrument": "VEN1_pack",
+      "nominal_kg_per_h": 80.0,
+      "operator": "VEN1",
+      "passport": "FP01"
+    },
+    {
+      "duration_h": 1,
+      "id": "FP02_prepare",
+      "instrument": "VEN1_prepare",
+      "nominal_kg_per_h": 60.0,
+      "operator": "VEN1",
+      "passport": "FP02"
+    },
+    {
+      "duration_h": 1,
+      "id": "FP02_cook",
+      "instrument": "VEN1_cook",
+      "nominal_kg_per_h": 60.0,
+      "operator": "VEN1",
+      "passport": "FP02"
+    },
+    {
+      "duration_h": 1,
+      "id": "FP02_pack",
+      "instrument": "VEN1_pack",
+      "nominal_kg_per_h": 80.0,
+      "operator": "VEN1",
+      "passport": "FP02"
+    },
+    {
+      "duration_h": 1,
+      "id": "FP03_prepare",
+      "instrument": "VEN1_prepare",
+      "nominal_kg_per_h": 60.0,
+      "operator": "VEN1",
+      "passport": "FP03"
+    },
+    {
+      "duration_h": 1,
+      "id": "FP03_cook",
+      "instrument": "VEN1_cook",
+      "nominal_kg_per_h": 60.0,
+      "operator": "VEN1",
+      "passport": "FP03"
+    },
+    {
+      "duration_h": 1,
+      "id": "FP03_pack",
+      "instrument": "VEN1_pack",
+      "nominal_kg_per_h": 80.0,
+      "operator": "VEN1",
+      "passport": "FP03"
+    },
+    {
+      "duration_h": 1,
+      "id": "FP04_prepare",
+      "instrument": "VEN2_prepare",
+      "nominal_kg_per_h": 60.0,
+      "operator": "VEN2",
+      "passport": "FP04"
+    },
+    {
+      "duration_h": 1,
+      "id": "FP04_cook",
+      "instrument": "VEN2_cook",
+      "nominal_kg_per_h": 60.0,
+      "operator": "VEN2",
+      "passport": "FP04"
+    },
+    {
+      "duration_h": 1,
+      "id": "FP04_pack",
+      "instrument": "VEN2_pack",
+      "nominal_kg_per_h": 80.0,
+      "operator": "VEN2",
+      "passport": "FP04"
+    },
+    {
+      "duration_h": 1,
+      "id": "FP05_prepare",
+      "instrument": "VEN2_prepare",
+      "nominal_kg_per_h": 60.0,
+      "operator": "VEN2",
+      "passport": "FP05"
+    },
+    {
+      "duration_h": 1,
+      "id": "FP05_cook",
+      "instrument": "VEN2_cook",
+      "nominal_kg_per_h": 60.0,
+      "operator": "VEN2",
+      "passport": "FP05"
+    },
+    {
+      "duration_h": 1,
+      "id": "FP05_pack",
+      "instrument": "VEN2_pack",
+      "nominal_kg_per_h": 80.0,
+      "operator": "VEN2",
+      "passport": "FP05"
+    },
+    {
+      "duration_h": 1,
+      "id": "FP06_prepare",
+      "instrument": "VEN2_prepare",
+      "nominal_kg_per_h": 60.0,
+      "operator": "VEN2",
+      "passport": "FP06"
+    },
+    {
+      "duration_h": 1,
+      "id": "FP06_cook",
+      "instrument": "VEN2_cook",
+      "nominal_kg_per_h": 60.0,
+      "operator": "VEN2",
+      "passport": "FP06"
+    },
+    {
+      "duration_h": 1,
+      "id": "FP06_pack",
+      "instrument": "VEN2_pack",
+      "nominal_kg_per_h": 80.0,
+      "operator": "VEN2",
+      "passport": "FP06"
+    }
+  ],
+  "passports": [
+    {
+      "designer": "FD",
+      "environment": {
+        "energy_impact": "NOT_MEASURED",
+        "mass_unit": "kg",
+        "residue_route": "ENV",
+        "water_impact": "NOT_MEASURED"
+      },
+      "id": "FP01",
+      "identity_levels": [
+        "type",
+        "batch",
+        "served_instance"
+      ],
+      "knowledge": {
+        "access_right": "license-required",
+        "provenance": "synthetic example",
+        "recipe_id": "RECIPE_FP01"
+      },
+      "name": "Budget Nutritious Meal",
+      "product": {
+        "input_kg": 150.0,
+        "input_kind": "synthetic ingredient-equivalent",
+        "meal_yield": 0.8,
+        "residue_yield": 0.2
+      },
+      "raw_kg": 150.0,
+      "rights_manager": "FO",
+      "service": {
+        "service_target": "campus availability",
+        "stages": [
+          "receive",
+          "prepare",
+          "cook",
+          "pack",
+          "serve"
+        ]
+      },
+      "supplier": "SUP1",
+      "target_meals_kg": 120.0,
+      "values": {
+        "health_evidence": "NOT_MEASURED",
+        "money_unit": "IDR",
+        "normative_predicates": [
+          "food_safety_review_required",
+          "affordability_review_required"
+        ],
+        "taste_evidence": "NOT_MEASURED"
+      },
+      "vendor": "VEN1",
+      "version": "1.0-synthetic"
+    },
+    {
+      "designer": "FD",
+      "environment": {
+        "energy_impact": "NOT_MEASURED",
+        "mass_unit": "kg",
+        "residue_route": "ENV",
+        "water_impact": "NOT_MEASURED"
+      },
+      "id": "FP02",
+      "identity_levels": [
+        "type",
+        "batch",
+        "served_instance"
+      ],
+      "knowledge": {
+        "access_right": "license-required",
+        "provenance": "synthetic example",
+        "recipe_id": "RECIPE_FP02"
+      },
+      "name": "Balanced Chicken Meal",
+      "product": {
+        "input_kg": 100.0,
+        "input_kind": "synthetic ingredient-equivalent",
+        "meal_yield": 0.8,
+        "residue_yield": 0.2
+      },
+      "raw_kg": 100.0,
+      "rights_manager": "FO",
+      "service": {
+        "service_target": "campus availability",
+        "stages": [
+          "receive",
+          "prepare",
+          "cook",
+          "pack",
+          "serve"
+        ]
+      },
+      "supplier": "SUP1",
+      "target_meals_kg": 80.0,
+      "values": {
+        "health_evidence": "NOT_MEASURED",
+        "money_unit": "IDR",
+        "normative_predicates": [
+          "food_safety_review_required",
+          "affordability_review_required"
+        ],
+        "taste_evidence": "NOT_MEASURED"
+      },
+      "vendor": "VEN1",
+      "version": "1.0-synthetic"
+    },
+    {
+      "designer": "FD",
+      "environment": {
+        "energy_impact": "NOT_MEASURED",
+        "mass_unit": "kg",
+        "residue_route": "ENV",
+        "water_impact": "NOT_MEASURED"
+      },
+      "id": "FP03",
+      "identity_levels": [
+        "type",
+        "batch",
+        "served_instance"
+      ],
+      "knowledge": {
+        "access_right": "license-required",
+        "provenance": "synthetic example",
+        "recipe_id": "RECIPE_FP03"
+      },
+      "name": "Local Fish Meal",
+      "product": {
+        "input_kg": 75.0,
+        "input_kind": "synthetic ingredient-equivalent",
+        "meal_yield": 0.8,
+        "residue_yield": 0.2
+      },
+      "raw_kg": 75.0,
+      "rights_manager": "FO",
+      "service": {
+        "service_target": "campus availability",
+        "stages": [
+          "receive",
+          "prepare",
+          "cook",
+          "pack",
+          "serve"
+        ]
+      },
+      "supplier": "SUP2",
+      "target_meals_kg": 60.0,
+      "values": {
+        "health_evidence": "NOT_MEASURED",
+        "money_unit": "IDR",
+        "normative_predicates": [
+          "food_safety_review_required",
+          "affordability_review_required"
+        ],
+        "taste_evidence": "NOT_MEASURED"
+      },
+      "vendor": "VEN1",
+      "version": "1.0-synthetic"
+    },
+    {
+      "designer": "FD",
+      "environment": {
+        "energy_impact": "NOT_MEASURED",
+        "mass_unit": "kg",
+        "residue_route": "ENV",
+        "water_impact": "NOT_MEASURED"
+      },
+      "id": "FP04",
+      "identity_levels": [
+        "type",
+        "batch",
+        "served_instance"
+      ],
+      "knowledge": {
+        "access_right": "license-required",
+        "provenance": "synthetic example",
+        "recipe_id": "RECIPE_FP04"
+      },
+      "name": "Gado-Gado Campus Meal",
+      "product": {
+        "input_kg": 75.0,
+        "input_kind": "synthetic ingredient-equivalent",
+        "meal_yield": 0.8,
+        "residue_yield": 0.2
+      },
+      "raw_kg": 75.0,
+      "rights_manager": "FO",
+      "service": {
+        "service_target": "campus availability",
+        "stages": [
+          "receive",
+          "prepare",
+          "cook",
+          "pack",
+          "serve"
+        ]
+      },
+      "supplier": "SUP2",
+      "target_meals_kg": 60.0,
+      "values": {
+        "health_evidence": "NOT_MEASURED",
+        "money_unit": "IDR",
+        "normative_predicates": [
+          "food_safety_review_required",
+          "affordability_review_required"
+        ],
+        "taste_evidence": "NOT_MEASURED"
+      },
+      "vendor": "VEN2",
+      "version": "1.0-synthetic"
+    },
+    {
+      "designer": "FD",
+      "environment": {
+        "energy_impact": "NOT_MEASURED",
+        "mass_unit": "kg",
+        "residue_route": "ENV",
+        "water_impact": "NOT_MEASURED"
+      },
+      "id": "FP05",
+      "identity_levels": [
+        "type",
+        "batch",
+        "served_instance"
+      ],
+      "knowledge": {
+        "access_right": "license-required",
+        "provenance": "synthetic example",
+        "recipe_id": "RECIPE_FP05"
+      },
+      "name": "Plant-Based Meal",
+      "product": {
+        "input_kg": 50.0,
+        "input_kind": "synthetic ingredient-equivalent",
+        "meal_yield": 0.8,
+        "residue_yield": 0.2
+      },
+      "raw_kg": 50.0,
+      "rights_manager": "FO",
+      "service": {
+        "service_target": "campus availability",
+        "stages": [
+          "receive",
+          "prepare",
+          "cook",
+          "pack",
+          "serve"
+        ]
+      },
+      "supplier": "SUP1",
+      "target_meals_kg": 40.0,
+      "values": {
+        "health_evidence": "NOT_MEASURED",
+        "money_unit": "IDR",
+        "normative_predicates": [
+          "food_safety_review_required",
+          "affordability_review_required"
+        ],
+        "taste_evidence": "NOT_MEASURED"
+      },
+      "vendor": "VEN2",
+      "version": "1.0-synthetic"
+    },
+    {
+      "designer": "FD",
+      "environment": {
+        "energy_impact": "NOT_MEASURED",
+        "mass_unit": "kg",
+        "residue_route": "ENV",
+        "water_impact": "NOT_MEASURED"
+      },
+      "id": "FP06",
+      "identity_levels": [
+        "type",
+        "batch",
+        "served_instance"
+      ],
+      "knowledge": {
+        "access_right": "license-required",
+        "provenance": "synthetic example",
+        "recipe_id": "RECIPE_FP06"
+      },
+      "name": "Quick Breakfast Meal",
+      "product": {
+        "input_kg": 50.0,
+        "input_kind": "synthetic ingredient-equivalent",
+        "meal_yield": 0.8,
+        "residue_yield": 0.2
+      },
+      "raw_kg": 50.0,
+      "rights_manager": "FO",
+      "service": {
+        "service_target": "campus availability",
+        "stages": [
+          "receive",
+          "prepare",
+          "cook",
+          "pack",
+          "serve"
+        ]
+      },
+      "supplier": "SUP2",
+      "target_meals_kg": 40.0,
+      "values": {
+        "health_evidence": "NOT_MEASURED",
+        "money_unit": "IDR",
+        "normative_predicates": [
+          "food_safety_review_required",
+          "affordability_review_required"
+        ],
+        "taste_evidence": "NOT_MEASURED"
+      },
+      "vendor": "VEN2",
+      "version": "1.0-synthetic"
+    }
+  ],
+  "requirements": [
+    {
+      "critical": true,
+      "evidence": "ecosystem_mission",
+      "id": "R01",
+      "layer": "L5",
+      "requirement": "Mission and measurable initial/target states",
+      "responsible": "GOV",
+      "trace_L1": "RES_GOV",
+      "trace_L2": "RULE_ecosystem_mission",
+      "trace_L3": "ARCH_GOV",
+      "trace_L4": "ROUTE_GOV",
+      "trace_L5": "MISSION_MSBT"
+    },
+    {
+      "critical": true,
+      "evidence": "stakeholder_mission",
+      "id": "R02",
+      "layer": "L5",
+      "requirement": "Individual stakeholder mission identities",
+      "responsible": "CON",
+      "trace_L1": "RES_CON",
+      "trace_L2": "RULE_stakeholder_mission",
+      "trace_L3": "ARCH_CON",
+      "trace_L4": "ROUTE_CON",
+      "trace_L5": "MISSION_MSBT"
+    },
+    {
+      "critical": true,
+      "evidence": "governance_rules",
+      "id": "R03",
+      "layer": "L5",
+      "requirement": "Ecosystem health/affordability constraints as predicates",
+      "responsible": "GOV",
+      "trace_L1": "RES_GOV",
+      "trace_L2": "RULE_governance_rules",
+      "trace_L3": "ARCH_GOV",
+      "trace_L4": "ROUTE_GOV",
+      "trace_L5": "MISSION_MSBT"
+    },
+    {
+      "critical": true,
+      "evidence": "routes",
+      "id": "R04",
+      "layer": "L4",
+      "requirement": "Alternative production routes",
+      "responsible": "VEN1",
+      "trace_L1": "RES_VEN1",
+      "trace_L2": "RULE_routes",
+      "trace_L3": "ARCH_VEN1",
+      "trace_L4": "ROUTE_VEN1",
+      "trace_L5": "MISSION_MSBT"
+    },
+    {
+      "critical": true,
+      "evidence": "temporal_mismatch",
+      "id": "R05",
+      "layer": "L4",
+      "requirement": "Supply demand synchronization",
+      "responsible": "OP",
+      "trace_L1": "RES_OP",
+      "trace_L2": "RULE_temporal_mismatch",
+      "trace_L3": "ARCH_OP",
+      "trace_L4": "ROUTE_OP",
+      "trace_L5": "MISSION_MSBT"
+    },
+    {
+      "critical": true,
+      "evidence": "passport_registry",
+      "id": "R06",
+      "layer": "L3",
+      "requirement": "Food Passport P/S/K/V/E typing",
+      "responsible": "FD",
+      "trace_L1": "RES_FD",
+      "trace_L2": "RULE_passport_registry",
+      "trace_L3": "ARCH_FD",
+      "trace_L4": "ROUTE_FD",
+      "trace_L5": "MISSION_MSBT"
+    },
+    {
+      "critical": true,
+      "evidence": "passport_identity",
+      "id": "R07",
+      "layer": "L3",
+      "requirement": "Food Passport type vs batch vs served instance",
+      "responsible": "FD",
+      "trace_L1": "RES_FD",
+      "trace_L2": "RULE_passport_identity",
+      "trace_L3": "ARCH_FD",
+      "trace_L4": "ROUTE_FD",
+      "trace_L5": "MISSION_MSBT"
+    },
+    {
+      "critical": true,
+      "evidence": "agent_registry",
+      "id": "R08",
+      "layer": "L3",
+      "requirement": "Agent roles and instrument ownership",
+      "responsible": "VEN2",
+      "trace_L1": "RES_VEN2",
+      "trace_L2": "RULE_agent_registry",
+      "trace_L3": "ARCH_VEN2",
+      "trace_L4": "ROUTE_VEN2",
+      "trace_L5": "MISSION_MSBT"
+    },
+    {
+      "critical": true,
+      "evidence": "contract_registry",
+      "id": "R09",
+      "layer": "L3",
+      "requirement": "Contract and recipe authorization",
+      "responsible": "FO",
+      "trace_L1": "RES_FO",
+      "trace_L2": "RULE_contract_registry",
+      "trace_L3": "ARCH_FO",
+      "trace_L4": "ROUTE_FO",
+      "trace_L5": "MISSION_MSBT"
+    },
+    {
+      "critical": true,
+      "evidence": "production_model",
+      "id": "R10",
+      "layer": "L2",
+      "requirement": "Material transformation with stated yields",
+      "responsible": "VEN1",
+      "trace_L1": "RES_VEN1",
+      "trace_L2": "RULE_production_model",
+      "trace_L3": "ARCH_VEN1",
+      "trace_L4": "ROUTE_VEN1",
+      "trace_L5": "MISSION_MSBT"
+    },
+    {
+      "critical": true,
+      "evidence": "vomr_events",
+      "id": "R11",
+      "layer": "L2",
+      "requirement": "VOMR resource-output-value ledger",
+      "responsible": "OP",
+      "trace_L1": "RES_OP",
+      "trace_L2": "RULE_vomr_events",
+      "trace_L3": "ARCH_OP",
+      "trace_L4": "ROUTE_OP",
+      "trace_L5": "MISSION_MSBT"
+    },
+    {
+      "critical": true,
+      "evidence": "exchange_ports",
+      "id": "R12",
+      "layer": "L2",
+      "requirement": "PSKVE typed exchange endpoints",
+      "responsible": "OP",
+      "trace_L1": "RES_OP",
+      "trace_L2": "RULE_exchange_ports",
+      "trace_L3": "ARCH_OP",
+      "trace_L4": "ROUTE_OP",
+      "trace_L5": "MISSION_MSBT"
+    },
+    {
+      "critical": true,
+      "evidence": "knowledge_rules",
+      "id": "R13",
+      "layer": "L2",
+      "requirement": "Non-rival knowledge read/access semantics",
+      "responsible": "KNOW",
+      "trace_L1": "RES_KNOW",
+      "trace_L2": "RULE_knowledge_rules",
+      "trace_L3": "ARCH_KNOW",
+      "trace_L4": "ROUTE_KNOW",
+      "trace_L5": "MISSION_MSBT"
+    },
+    {
+      "critical": true,
+      "evidence": "mig_profiles",
+      "id": "R14",
+      "layer": "L2",
+      "requirement": "Planned/committed/realized MIG separation",
+      "responsible": "VEN1",
+      "trace_L1": "RES_VEN1",
+      "trace_L2": "RULE_mig_profiles",
+      "trace_L3": "ARCH_VEN1",
+      "trace_L4": "ROUTE_VEN1",
+      "trace_L5": "MISSION_MSBT"
+    },
+    {
+      "critical": true,
+      "evidence": "execution_guards",
+      "id": "R15",
+      "layer": "L2",
+      "requirement": "No production without inputs, capacity or authority",
+      "responsible": "GOV",
+      "trace_L1": "RES_GOV",
+      "trace_L2": "RULE_execution_guards",
+      "trace_L3": "ARCH_GOV",
+      "trace_L4": "ROUTE_GOV",
+      "trace_L5": "MISSION_MSBT"
+    },
+    {
+      "critical": true,
+      "evidence": "material_balance",
+      "id": "R16",
+      "layer": "L1",
+      "requirement": "Physical mass balance including work in progress",
+      "responsible": "ENV",
+      "trace_L1": "RES_ENV",
+      "trace_L2": "RULE_material_balance",
+      "trace_L3": "ARCH_ENV",
+      "trace_L4": "ROUTE_ENV",
+      "trace_L5": "MISSION_MSBT"
+    },
+    {
+      "critical": true,
+      "evidence": "financial_ledger",
+      "id": "R17",
+      "layer": "L1",
+      "requirement": "Financial postings balanced by counterparty",
+      "responsible": "FIN",
+      "trace_L1": "RES_FIN",
+      "trace_L2": "RULE_financial_ledger",
+      "trace_L3": "ARCH_FIN",
+      "trace_L4": "ROUTE_FIN",
+      "trace_L5": "MISSION_MSBT"
+    },
+    {
+      "critical": true,
+      "evidence": "run_manifest",
+      "id": "R18",
+      "layer": "L1",
+      "requirement": "Reproducibility and source provenance",
+      "responsible": "OP",
+      "trace_L1": "RES_OP",
+      "trace_L2": "RULE_run_manifest",
+      "trace_L3": "ARCH_OP",
+      "trace_L4": "ROUTE_OP",
+      "trace_L5": "MISSION_MSBT"
+    }
+  ],
+  "scenarios": [
+    {
+      "cooking_factor": 1.0,
+      "delay": 1,
+      "demand_factor": 1.0,
+      "denied_recipe": null,
+      "description": "Reference demand and supply",
+      "early_mig": false,
+      "missing_recipe": null,
+      "name": "normal",
+      "raw_shock_factor": 1.0,
+      "raw_shock_fps": [],
+      "shelf_life": 5,
+      "supply_factor": 1.0,
+      "vendor_outage": false
+    },
+    {
+      "cooking_factor": 1.0,
+      "delay": 1,
+      "demand_factor": 1.4,
+      "denied_recipe": null,
+      "description": "Higher meal demand",
+      "early_mig": false,
+      "missing_recipe": null,
+      "name": "exam_period",
+      "raw_shock_factor": 1.0,
+      "raw_shock_fps": [],
+      "shelf_life": 5,
+      "supply_factor": 1.0,
+      "vendor_outage": false
+    },
+    {
+      "cooking_factor": 1.0,
+      "delay": 1,
+      "demand_factor": 0.5,
+      "denied_recipe": null,
+      "description": "Lower demand and possible unsold meals",
+      "early_mig": false,
+      "missing_recipe": null,
+      "name": "campus_holiday",
+      "raw_shock_factor": 1.0,
+      "raw_shock_fps": [],
+      "shelf_life": 5,
+      "supply_factor": 1.0,
+      "vendor_outage": false
+    },
+    {
+      "cooking_factor": 1.0,
+      "delay": 1,
+      "demand_factor": 0.75,
+      "denied_recipe": null,
+      "description": "Illustrative purchasing-power shock",
+      "early_mig": false,
+      "missing_recipe": null,
+      "name": "economic_crisis",
+      "raw_shock_factor": 1.0,
+      "raw_shock_fps": [],
+      "shelf_life": 5,
+      "supply_factor": 1.0,
+      "vendor_outage": false
+    },
+    {
+      "cooking_factor": 1.0,
+      "delay": 3,
+      "demand_factor": 1.0,
+      "denied_recipe": null,
+      "description": "Longer transit and lower supplier capacity",
+      "early_mig": false,
+      "missing_recipe": null,
+      "name": "rainy_season",
+      "raw_shock_factor": 1.0,
+      "raw_shock_fps": [],
+      "shelf_life": 5,
+      "supply_factor": 0.85,
+      "vendor_outage": false
+    },
+    {
+      "cooking_factor": 0.8,
+      "delay": 1,
+      "demand_factor": 1.0,
+      "denied_recipe": null,
+      "description": "Reduced supply and production capacity",
+      "early_mig": false,
+      "missing_recipe": null,
+      "name": "dry_season",
+      "raw_shock_factor": 1.0,
+      "raw_shock_fps": [],
+      "shelf_life": 5,
+      "supply_factor": 0.78,
+      "vendor_outage": false
+    },
+    {
+      "cooking_factor": 1.0,
+      "delay": 1,
+      "demand_factor": 1.0,
+      "denied_recipe": null,
+      "description": "Reduced plant-ingredient availability",
+      "early_mig": false,
+      "missing_recipe": null,
+      "name": "crop_failure",
+      "raw_shock_factor": 0.6,
+      "raw_shock_fps": [
+        "FP01",
+        "FP04",
+        "FP05"
+      ],
+      "shelf_life": 5,
+      "supply_factor": 1.0,
+      "vendor_outage": false
+    },
+    {
+      "cooking_factor": 1.0,
+      "delay": 1,
+      "demand_factor": 1.0,
+      "denied_recipe": null,
+      "description": "Reduced protein-meal ingredient availability",
+      "early_mig": false,
+      "missing_recipe": null,
+      "name": "livestock_outbreak",
+      "raw_shock_factor": 0.45,
+      "raw_shock_fps": [
+        "FP02",
+        "FP03"
+      ],
+      "shelf_life": 5,
+      "supply_factor": 1.0,
+      "vendor_outage": false
+    },
+    {
+      "cooking_factor": 1.0,
+      "delay": 4,
+      "demand_factor": 1.0,
+      "denied_recipe": null,
+      "description": "Controlled RQ1 temporal mismatch",
+      "early_mig": false,
+      "missing_recipe": null,
+      "name": "supplier_delay",
+      "raw_shock_factor": 1.0,
+      "raw_shock_fps": [],
+      "shelf_life": 5,
+      "supply_factor": 1.0,
+      "vendor_outage": false
+    },
+    {
+      "cooking_factor": 0.35,
+      "delay": 1,
+      "demand_factor": 1.0,
+      "denied_recipe": null,
+      "description": "Controlled RQ1 capacity reduction",
+      "early_mig": false,
+      "missing_recipe": null,
+      "name": "cooker_failure",
+      "raw_shock_factor": 1.0,
+      "raw_shock_fps": [],
+      "shelf_life": 5,
+      "supply_factor": 1.0,
+      "vendor_outage": false
+    },
+    {
+      "cooking_factor": 1.0,
+      "delay": 1,
+      "demand_factor": 1.0,
+      "denied_recipe": "FP02",
+      "description": "Controlled negative authorization",
+      "early_mig": false,
+      "missing_recipe": null,
+      "name": "no_license",
+      "raw_shock_factor": 1.0,
+      "raw_shock_fps": [],
+      "shelf_life": 5,
+      "supply_factor": 1.0,
+      "vendor_outage": false
+    },
+    {
+      "cooking_factor": 1.0,
+      "delay": 1,
+      "demand_factor": 1.0,
+      "denied_recipe": null,
+      "description": "Controlled missing-recipe test",
+      "early_mig": false,
+      "missing_recipe": "FP05",
+      "name": "missing_knowledge",
+      "raw_shock_factor": 1.0,
+      "raw_shock_fps": [],
+      "shelf_life": 5,
+      "supply_factor": 1.0,
+      "vendor_outage": false
+    },
+    {
+      "cooking_factor": 1.0,
+      "delay": 1,
+      "demand_factor": 1.0,
+      "denied_recipe": null,
+      "description": "Controlled vendor outage",
+      "early_mig": false,
+      "missing_recipe": null,
+      "name": "vendor_outage",
+      "raw_shock_factor": 1.0,
+      "raw_shock_fps": [],
+      "shelf_life": 5,
+      "supply_factor": 1.0,
+      "vendor_outage": true
+    },
+    {
+      "cooking_factor": 1.0,
+      "delay": 1,
+      "demand_factor": 1.0,
+      "denied_recipe": null,
+      "description": "Controlled oversupply and shelf-life case",
+      "early_mig": true,
+      "missing_recipe": null,
+      "name": "premature_production",
+      "raw_shock_factor": 1.0,
+      "raw_shock_fps": [],
+      "shelf_life": 3,
+      "supply_factor": 1.0,
+      "vendor_outage": false
+    }
+  ],
+  "stakeholders": [
+    {
+      "id": "SUP1",
+      "layer": "L5",
+      "mission": "Supply ingredients A",
+      "role": "supplier"
+    },
+    {
+      "id": "SUP2",
+      "layer": "L5",
+      "mission": "Supply ingredients B",
+      "role": "supplier"
+    },
+    {
+      "id": "VEN1",
+      "layer": "L5",
+      "mission": "Prepare and serve meals",
+      "role": "vendor"
+    },
+    {
+      "id": "VEN2",
+      "layer": "L5",
+      "mission": "Prepare and serve meals",
+      "role": "vendor"
+    },
+    {
+      "id": "FD",
+      "layer": "L5",
+      "mission": "Specify menu designs and knowledge",
+      "role": "food_designer"
+    },
+    {
+      "id": "FO",
+      "layer": "L5",
+      "mission": "Manage authorized recipe access",
+      "role": "food_owner"
+    },
+    {
+      "id": "CON",
+      "layer": "L5",
+      "mission": "Obtain affordable acceptable meals",
+      "role": "consumer"
+    },
+    {
+      "id": "OP",
+      "layer": "L5",
+      "mission": "Coordinate information and settlement",
+      "role": "operator"
+    },
+    {
+      "id": "GOV",
+      "layer": "L5",
+      "mission": "Define the service and safety constraints",
+      "role": "campus"
+    },
+    {
+      "id": "ENV",
+      "layer": "L5",
+      "mission": "Collect and account for residues and waste",
+      "role": "waste_manager"
+    },
+    {
+      "id": "FIN",
+      "layer": "L5",
+      "mission": "Provide working capital and track obligations",
+      "role": "financier"
+    },
+    {
+      "id": "KNOW",
+      "layer": "L5",
+      "mission": "Provide validated information",
+      "role": "knowledge_provider"
+    }
+  ]
+}

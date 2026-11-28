@@ -1,0 +1,13 @@
+{
+  "actual": "executed rate bounded by resource/authorization, kg/h",
+  "committed": "planned intensity after instrument availability, kg/h",
+  "event_phasing": [
+    "arrivals and completions",
+    "expiration and consumption",
+    "dispatch and start operations; completion next hour"
+  ],
+  "finite_state_oracle": "3 units, two tasks, shared binary resource; 320 cases",
+  "no_scalar_aggregation_of_incommensurate_RMOV": "physical units required",
+  "nominal_utilization": "actual rate / nominal capacity; distinct from effective-capacity utilization",
+  "planned": "normalized command intent [0,1] per operation"
+}

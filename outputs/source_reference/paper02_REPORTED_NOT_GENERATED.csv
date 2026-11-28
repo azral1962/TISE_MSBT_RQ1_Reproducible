@@ -1,0 +1,12 @@
+source,source_table,benchmark,case,target_meals_kg,consumed_kg,recovered_residue_kg,first_target_hour,provider_cash_thousand_idr,provenance
+paper-02.pdf,Table II,five_agent,Normal,320,320,80,8,1470,TRANSCRIBED_FROM_UPLOADED_PAPER_NOT_CODE_OUTPUT
+paper-02.pdf,Table II,five_agent,Parallel,320,320,80,7,1470,TRANSCRIBED_FROM_UPLOADED_PAPER_NOT_CODE_OUTPUT
+paper-02.pdf,Table II,five_agent,Failure,320,0,0,,190,TRANSCRIBED_FROM_UPLOADED_PAPER_NOT_CODE_OUTPUT
+paper-02.pdf,Table II,five_agent,Alternative,320,320,80,13,1470,TRANSCRIBED_FROM_UPLOADED_PAPER_NOT_CODE_OUTPUT
+paper-02.pdf,Table II,five_agent,No license,320,0,0,,200,TRANSCRIBED_FROM_UPLOADED_PAPER_NOT_CODE_OUTPUT
+paper-02.pdf,Table VII,six_product,Normal,400,400,100,9,,TRANSCRIBED_FROM_UPLOADED_PAPER_NOT_CODE_OUTPUT
+paper-02.pdf,Table VII,six_product,Half cooker,400,400,100,14,,TRANSCRIBED_FROM_UPLOADED_PAPER_NOT_CODE_OUTPUT
+paper-02.pdf,Table VII,six_product,FP-02 denied,400,320,80,,,TRANSCRIBED_FROM_UPLOADED_PAPER_NOT_CODE_OUTPUT
+paper-02.pdf,Table VII,six_product,FP-05 missing,400,360,90,,,TRANSCRIBED_FROM_UPLOADED_PAPER_NOT_CODE_OUTPUT
+paper-02.pdf,Table VII,six_product,Transit 3 h,400,400,100,11,,TRANSCRIBED_FROM_UPLOADED_PAPER_NOT_CODE_OUTPUT
+paper-02.pdf,Table VII,six_product,Lower demand,340,340,100,9,,TRANSCRIBED_FROM_UPLOADED_PAPER_NOT_CODE_OUTPUT

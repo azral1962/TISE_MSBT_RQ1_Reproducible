@@ -1,0 +1,45 @@
+{
+  "engine_ports": [
+    "material",
+    "service_product",
+    "knowledge",
+    "license",
+    "payment",
+    "residue"
+  ],
+  "layers": {
+    "L1": "Resources and Technology: ingredients, labor, capital, data, computing",
+    "L2": "Engine: VOMR, PSKVE exchanges, workflow and MIG rules",
+    "L3": "Architecture: Food Passports, agents, facilities, contracts",
+    "L4": "Routes: feasible alternatives from initial to target states",
+    "L5": "Ecosystem: stakeholder needs, missions, values, viability"
+  },
+  "name": "RQ1 five-layer reference model",
+  "production_stages": [
+    "supplier dispatch",
+    "transit",
+    "preparation",
+    "cooking",
+    "packaging",
+    "consumption"
+  ],
+  "separation_of_concerns": "passports and constraints / processes / execution / observability / external controller",
+  "typed_entities": [
+    "FoodPassportType",
+    "ProductionBatch",
+    "MealInstance",
+    "Stakeholder",
+    "Operation",
+    "Instrument",
+    "Contract",
+    "MIGProfile",
+    "VOMREvent"
+  ],
+  "unsupported_claims": [
+    "empirical predictive validity",
+    "nutritional safety certification",
+    "human expert endorsement",
+    "optimal scheduling",
+    "LLM superiority"
+  ]
+}

@@ -1,0 +1,5 @@
+id,hypotheses,method,data
+E1,H1a,semantic and negative tests,"CQ results, model validator, bad-instance probes"
+E2,H1a/H1b,nested B0-B3 feature-support comparison,"CQ support matrix, not empirical performance"
+E3,H1b/H1c,synthetic temporal scenarios with conservation and mismatch,"hourly traces, logs, MIG, product and scenario metrics"
+E4,H1c,finite-state oracle and pending expert study,"320 exhaustive toy states, blank review form"

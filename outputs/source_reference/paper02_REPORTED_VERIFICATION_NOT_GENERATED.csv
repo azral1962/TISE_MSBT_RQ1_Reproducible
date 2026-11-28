@@ -1,0 +1,7 @@
+source_table,test_group,tested,passed_after_repairs
+Table VIII,analytical single operation,200,200
+Table VIII,paired randomized ecosystem,60,60
+Table VIII,boundary probes,2,2
+Table VIII,total,262,262
+text pages 7–8,restricted finite-state oracle,320,320
+text pages 7–8,fresh-seed paired configurations,120,120

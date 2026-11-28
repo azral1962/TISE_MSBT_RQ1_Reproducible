@@ -1,0 +1,154 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\title{Explanation of the Infographic:\\RQ1 -- Proof Plan for TISE--MSBT Ecosystem Modeling}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.92\textwidth]{rq1_ecosystem_modeling_proof_plan.png}
+    \caption{Infographic summarizing the proof plan for Research Question 1 (RQ1) in the TISE--MSBT research program.}
+\end{figure}
+
+\section{Overview}
+This infographic presents the detailed proof plan for \textbf{Research Question 1 (RQ1)} in the TISE--MSBT project. RQ1 asks:
+
+\begin{quote}
+\emph{How can a coherent, executable, mission-oriented model of a campus food ecosystem be developed by integrating Food Passports, stakeholder missions, production instruments, PSKVE exchanges, VOMR transformations, and Mission Intensity Graphs (MIGs)?}
+\end{quote}
+
+The infographic explains how the research will demonstrate that the proposed ecosystem model is not only conceptually meaningful, but also sufficiently structured, internally consistent, temporally expressive, and executable as the formal basis for subsequent simulation and recommendation studies.
+
+\section{Core Purpose of the Infographic}
+The main purpose of the infographic is to summarize the full \textbf{proof strategy} for RQ1. In this context, ``proof'' does not mean a purely mathematical theorem. Instead, it refers to a research-based demonstration that the proposed model is:
+\begin{itemize}[leftmargin=1.5em]
+    \item structurally coherent,
+    \item semantically consistent,
+    \item able to represent temporal mission dynamics,
+    \item and implementable as an executable reference model.
+\end{itemize}
+
+The infographic therefore serves as a roadmap from conceptual modeling to evaluation evidence.
+
+\section{Main Hypotheses}
+The infographic identifies three main hypotheses.
+
+\subsection*{H1a: Structural Coherence}
+The first hypothesis states that integrating Food Passports, stakeholder roles, production instruments, PSKVE exchanges, and VOMR transformations will produce a model with better structural coverage and traceability than simpler product or supply-chain descriptions.
+
+\subsection*{H1b: Temporal Expressiveness}
+The second hypothesis states that adding \textbf{Mission Intensity Graphs (MIGs)} improves the model's ability to represent temporal coordination, dependency, and mismatch across stakeholders.
+
+\subsection*{H1c: Executability}
+The third hypothesis states that the conceptual model can be translated into a thin executable prototype without losing its essential semantics and constraints.
+
+\section{Five-Layer View}
+The infographic places RQ1 within a \textbf{five-layer view} of the ecosystem. This layer-based view helps ensure that the model captures both meaning and implementation.
+
+\begin{longtable}{p{0.18\textwidth} p{0.74\textwidth}}
+\toprule
+\textbf{Layer} & \textbf{Role in the Infographic} \\
+\midrule
+\textbf{L5 -- Ecosystem} & Covers needs, stakeholders, mission goals, and sustainability concerns. This is the top-level ecosystem perspective. \\
+\textbf{L4 -- Routes} & Represents alternative pathways, strategies, and operational routes through which ecosystem goals may be achieved. \\
+\textbf{L3 -- Architecture} & Includes Food Passports, actors, instruments, and contractual or organizational relationships. \\
+\textbf{L2 -- Engine} & Contains VOMR, PSKVE exchange logic, and the operational rules that govern activity and transformation. \\
+\textbf{L1 -- Resources \& Technology} & Refers to data, energy, tools, infrastructure, and computing resources that support execution. \\
+\bottomrule
+\end{longtable}
+
+The infographic emphasizes that a sound RQ1 model must show clear traceability across these five layers.
+
+\section{Research Workflow}
+The infographic organizes the work into six sequential work packages (WPs):
+
+\begin{enumerate}[leftmargin=1.8em]
+    \item \textbf{WP1.1 -- Mission \& Requirements}: define mission goals, needs, and research scope.
+    \item \textbf{WP1.2 -- Food Passport, Stakeholders \& Instruments}: define the core ecosystem entities and their roles.
+    \item \textbf{WP1.3 -- VOMR and PSKVE Exchange Model}: formalize transformations and exchanges among stakeholders.
+    \item \textbf{WP1.4 -- Formal MIG Modeling}: represent time-dependent mission intensity and synchronization.
+    \item \textbf{WP1.5 -- Integrated Five-Layer Reference Architecture}: integrate all previous components into one coherent framework.
+    \item \textbf{WP1.6 -- Proof Experiments and Review}: evaluate the model using experiments and expert assessment.
+\end{enumerate}
+
+This workflow shows that RQ1 is not treated as a single modeling step, but as a structured research program that gradually builds and verifies the ecosystem model.
+
+\section{Four Proof Experiments}
+A major contribution of the infographic is the definition of \textbf{four proof experiments}. These experiments provide the evidence needed to evaluate the hypotheses.
+
+\subsection*{E1 -- Structural and Semantic Coherence}
+This experiment tests whether the model is internally consistent and semantically clear. It checks whether the entities, relations, and layers fit together logically and whether cross-layer traceability is preserved.
+
+\subsection*{E2 -- Comparative Representation Study}
+This experiment compares different model variants, denoted in the infographic as \textbf{B0, B1, B2, and B3}. The purpose is to examine the value added by Food Passports, VOMR, and MIG. In other words, the research does not assume that the full model is automatically superior; it explicitly compares simpler and richer representations.
+
+\subsection*{E3 -- Temporal Dependency and Mismatch Tests}
+This experiment focuses on time-dependent behavior. It tests whether the model can represent temporal dependencies among stakeholders, identify mismatches, and explain substitution or adjustment scenarios.
+
+\subsection*{E4 -- Expert Evaluation and Executable Slice}
+This experiment asks domain experts to review the model and also verifies a \textbf{thin executable reference slice}. The aim is to ensure that the model is understandable, usable, and sufficiently formalized to be run as a prototype.
+
+\section{Expected Outputs}
+The infographic lists the main outputs expected from RQ1. These outputs represent both conceptual artifacts and evidence artifacts.
+
+\begin{longtable}{p{0.12\textwidth} p{0.78\textwidth}}
+\toprule
+\textbf{Code} & \textbf{Expected Output} \\
+\midrule
+\textbf{A1} & Mission and Requirements Specification \\
+\textbf{A2} & Ecosystem Entity and Relation Model \\
+\textbf{A3} & Production and Exchange Model \\
+\textbf{A4} & Formal Temporal MIG Model \\
+\textbf{A5} & Integrated Five-Layer Reference Architecture \\
+\textbf{A6} & Proof Experiments and Review Instruments \\
+\textbf{A7} & Success Evidence, including evaluative proof artifacts \\
+\bottomrule
+\end{longtable}
+
+These outputs show that RQ1 is designed to produce not only a diagram or theory, but a reusable research foundation.
+
+\section{Success Evidence}
+The infographic also states the criteria for judging whether RQ1 has been successfully demonstrated. These include:
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{High requirement coverage}: the model addresses the major needs and mission requirements.
+    \item \textbf{Clear traceability across layers}: the model links ecosystem goals to architecture, engine logic, and resources.
+    \item \textbf{Correct handling of temporal mismatches}: MIG-based modeling correctly represents timing and synchronization issues.
+    \item \textbf{Zero critical constraint violations}: no unresolved critical contradictions remain in the formal model.
+    \item \textbf{Model can be executed as a thin prototype}: the model is not purely descriptive.
+    \item \textbf{Expert review shows no unresolved critical issues}: knowledgeable reviewers accept the model as a valid foundation.
+\end{itemize}
+
+These criteria are important because they define what counts as evidence for RQ1.
+
+\section{Interpretation of the Infographic}
+Taken as a whole, the infographic communicates several important ideas.
+
+First, it shows that ecosystem modeling is treated as an \textbf{engineering problem}, not merely a conceptual narrative. The model must be built, tested, compared, and reviewed.
+
+Second, it shows that \textbf{Mission Intensity Graphs (MIGs)} are central to the temporal dimension of the ecosystem. They are not just visual decorations; they are proposed as a mechanism for representing timing, coordination, and mismatch.
+
+Third, it emphasizes that the ecosystem model is \textbf{layered and integrative}. It must connect stakeholders, structures, transformations, time, and technology.
+
+Fourth, it clarifies that the outcome of RQ1 is a \textbf{formal foundation} for the next research stages. In the final statement of the infographic, RQ1 is explicitly presented as the foundation for:
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{RQ2}: simulation of the ecosystem under different scenarios, and
+    \item \textbf{RQ3}: recommendation and coordination mechanisms, including AI-supported approaches.
+\end{itemize}
+
+\section{Conclusion}
+This infographic summarizes the proof plan for establishing the formal modeling foundation of the TISE--MSBT ecosystem. It organizes the work into hypotheses, layers, work packages, proof experiments, expected outputs, and success evidence.
+
+Its central message is that RQ1 is not complete simply because a model exists. Rather, the model must be shown to be coherent, expressive, traceable, and executable. Once this has been established, it becomes a reliable foundation for the later stages of the research, namely simulation (RQ2) and multi-stakeholder recommendation and coordination (RQ3).
+
+\end{document}

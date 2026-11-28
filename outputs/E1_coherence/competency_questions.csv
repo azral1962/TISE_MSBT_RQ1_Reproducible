@@ -1,0 +1,13 @@
+id,question,required_feature,synthetic_model_answerable,evidence_status,note
+CQ01,Identify supplier and ingredient quantities for FP02,product,True,STRUCTURE_OR_E3_CHECK,"Conceptual answerability, not empirical validity"
+CQ02,Find the vendor assigned to FP04,product,True,STRUCTURE_OR_E3_CHECK,"Conceptual answerability, not empirical validity"
+CQ03,"Trace designer, owner and recipe authorization",passport,True,STRUCTURE_OR_E3_CHECK,"Conceptual answerability, not empirical validity"
+CQ04,Retrieve stated knowledge and conformance checks,passport,True,STRUCTURE_OR_E3_CHECK,"Conceptual answerability, not empirical validity"
+CQ05,Trace environment and waste classification,passport,True,STRUCTURE_OR_E3_CHECK,"Conceptual answerability, not empirical validity"
+CQ06,"Trace input, mission, output and realized value separately",vomr,True,STRUCTURE_OR_E3_CHECK,"Conceptual answerability, not empirical validity"
+CQ07,Trace cash transfer and its counterpart,vomr,True,STRUCTURE_OR_E3_CHECK,"Conceptual answerability, not empirical validity"
+CQ08,Trace authorized knowledge transfer without consuming source,vomr,True,STRUCTURE_OR_E3_CHECK,"Conceptual answerability, not empirical validity"
+CQ09,Distinguish committed from actual MIG,mig,True,STRUCTURE_OR_E3_CHECK,"Conceptual answerability, not empirical validity"
+CQ10,Explain temporal supply and production mismatch,mig,True,STRUCTURE_OR_E3_CHECK,"Conceptual answerability, not empirical validity"
+CQ11,Trace lead time from supplier to consumer outcome,mig,True,STRUCTURE_OR_E3_CHECK,"Conceptual answerability, not empirical validity"
+CQ12,Prove a meal is genuinely nutritious by laboratory assay,empirical,False,NOT_AVAILABLE_EMPIRICALLY,"Conceptual answerability, not empirical validity"

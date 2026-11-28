@@ -1,0 +1,7 @@
+id,name,version,designer,rights_manager,vendor,supplier,input_kg,meal_yield,residue_yield,target_meals_kg,knowledge_provenance,health_evidence,taste_evidence
+FP01,Budget Nutritious Meal,1.0-synthetic,FD,FO,VEN1,SUP1,150.0,0.8,0.2,120.0,synthetic example,NOT_MEASURED,NOT_MEASURED
+FP02,Balanced Chicken Meal,1.0-synthetic,FD,FO,VEN1,SUP1,100.0,0.8,0.2,80.0,synthetic example,NOT_MEASURED,NOT_MEASURED
+FP03,Local Fish Meal,1.0-synthetic,FD,FO,VEN1,SUP2,75.0,0.8,0.2,60.0,synthetic example,NOT_MEASURED,NOT_MEASURED
+FP04,Gado-Gado Campus Meal,1.0-synthetic,FD,FO,VEN2,SUP2,75.0,0.8,0.2,60.0,synthetic example,NOT_MEASURED,NOT_MEASURED
+FP05,Plant-Based Meal,1.0-synthetic,FD,FO,VEN2,SUP1,50.0,0.8,0.2,40.0,synthetic example,NOT_MEASURED,NOT_MEASURED
+FP06,Quick Breakfast Meal,1.0-synthetic,FD,FO,VEN2,SUP2,50.0,0.8,0.2,40.0,synthetic example,NOT_MEASURED,NOT_MEASURED

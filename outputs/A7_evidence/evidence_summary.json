@@ -1,0 +1,30 @@
+{
+  "E2_baseline_comparison": "SPECIFICATION_COVERAGE_ONLY",
+  "E3_critical_balance_checks_passed": true,
+  "E3_scenario_count": 14,
+  "E3_seed_count": 30,
+  "E3_simulation_runs": 420,
+  "E4_expert_review": "NOT_CONDUCTED",
+  "E4_field_validation": "NOT_CONDUCTED",
+  "E4_finite_state_checks": 320,
+  "E4_finite_state_checks_passed": 320,
+  "H1a_conclusion": "partial machine-verified structural evidence, pending independent reviews/comparators",
+  "H1b_conclusion": "temporal mechanism demonstrated in synthetic cases, not superiority proof",
+  "H1c_conclusion": "bounded executable reference slice and finite-state check passed if no failures",
+  "RQ1_final_proof_status": "INCOMPLETE_UNTIL_EXPERT_AND_EXTERNAL_VALIDATION",
+  "bad_configuration_probes": 10,
+  "bad_configuration_probes_detected": 10,
+  "competency_questions_answerable_synthetically": 11,
+  "competency_questions_empirical_unanswered": 1,
+  "competency_questions_total": 12,
+  "data_status": "SYNTHETIC",
+  "model_version": "1.0",
+  "requirements_total": 18,
+  "requirements_traceable_all_five_layers": 18,
+  "research_question": "RQ1: coherent executable mission-oriented MSBT ecosystem model",
+  "source_alignment": {
+    "RQ1_infographic": "RQ1_Infographic_Explanation.tex / RQ1 proof plan illustration",
+    "paper_02": "Mission Workflow and Intensity Graphs: A Unified Framework for Modeling Mission-Oriented Ecosystems (provided PDF)",
+    "paper_02_reproduction_limit": "This package is not the original source code; uses six-product targets and bounded semantics described there."
+  }
+}
